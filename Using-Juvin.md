@@ -1,6 +1,6 @@
 ## Rewrite a draft
 
-1. In Gmail, reply to a message or start a new one, and write your draft.
+1. In Gmail or Outlook on the web, reply to a message or start a new one, and write your draft.
 2. Select the text you want rewritten: a line, a paragraph, or the whole draft.
 3. Press **Ctrl+Shift+F** (the Control key on a Mac too). The action menu opens beside the draft.
 
@@ -21,6 +21,8 @@ When the rewrite is ready, it replaces your selection in place. A note says so, 
 ![The rewrite applied, with the undo note](images/menu-applied.png)
 
 Juvin reads the whole conversation, including messages Gmail has collapsed, so the rewrite keeps the deadlines, names, and promises already in the thread. It only ever changes your draft.
+
+In Outlook, Juvin reads the messages that are open on the page. When some are collapsed, the right-click list says **Loaded messages only** and how many it skipped; open them before you press the shortcut if they matter. A reply in its own tab or window carries the earlier message quoted below it, and Juvin reads that.
 
 ## Ask for something else
 
@@ -54,4 +56,4 @@ Right-click the Juvin mark for the full list. At the top it shows what Juvin rea
 
 ## Other sites
 
-Juvin works in Gmail out of the box. To use it in email editors on other sites, see [Browser extension](Browser-Extension#gmail-and-other-sites).
+Juvin works in Gmail and Outlook on the web out of the box. To use it in email editors on other sites, see [Browser extension](Browser-Extension#gmail-outlook-and-other-sites).

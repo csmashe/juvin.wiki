@@ -1,4 +1,4 @@
-**Juvin works beside you.** It rewrites the email you are drafting in Gmail, using the conversation it replies to, with a model on your own computer or network.
+**Juvin works beside you.** It rewrites the email you are drafting in Gmail or Outlook on the web, using the conversation it replies to, with a model on your own computer or network.
 
 Select your draft, press **Ctrl+Shift+F**, and a menu of actions opens beside it. Pick one, and the draft changes in place. **Ctrl+Z** puts the original back.
 

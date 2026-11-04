@@ -43,4 +43,10 @@ Some desktops, such as GNOME on Wayland, do not let an app bring another app's w
 
 ## Still stuck
 
-Open an issue on the [Issues](https://github.com/csmashe/juvin/issues) page with your system, your browser, and what you saw. Juvin writes no log files with your email in them, and you never need to send one.
+Open an issue on the [Issues](https://github.com/csmashe/juvin/issues) page with your system, your browser, and what you saw.
+
+It helps to attach Juvin's log. It never holds your email, a prompt, or a rewrite, only what Juvin did, with lengths and error types. It is `juvin.log` in the `Logs` folder of Juvin's data folder, with `juvin.previous.log` from the run before:
+
+- **Windows:** `%LOCALAPPDATA%\Juvin\Logs`
+- **macOS:** `~/Library/Application Support/Juvin/Logs`
+- **Linux:** `~/.local/share/Juvin/Logs`

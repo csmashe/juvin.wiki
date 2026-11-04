@@ -2,14 +2,16 @@ The Juvin extension reads the draft you select and the conversation around it, a
 
 ## Install it
 
-The extension is in review at both stores. Once it is listed, install it from:
+Install it from:
 
 - **Chrome, Edge, Brave, and other Chromium browsers:** the [Chrome Web Store](https://chromewebstore.google.com/detail/igmlmppjhljfjnepflcpjblbdilkalkg)
 - **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/juvin/)
 
-Until then, developers can load it from the source; [extension/README.md](https://github.com/csmashe/juvin/blob/main/extension/README.md) explains how.
+Developers can also load it from the source; [extension/README.md](https://github.com/csmashe/juvin/blob/main/extension/README.md) explains how.
 
 The Chrome Web Store version needs Juvin 0.1.0-alpha.2 or later. If you set up an earlier Juvin, open **Settings, Browser connector** and press **Update** on the Chrome row once.
+
+Outlook on the web needs version 0.1.2 of the extension and Juvin 0.1.0-alpha.3 or later. When the browser updates the extension to 0.1.2, Chrome asks you to allow it on the Outlook sites; accept, or Juvin keeps working in Gmail only.
 
 ## Connect it
 
@@ -21,9 +23,9 @@ Then click the Juvin icon in the browser's toolbar. The popup should say **Conne
 
 If it says **Not connected**, see [Troubleshooting](Troubleshooting#the-extension-says-not-connected).
 
-## Gmail and other sites
+## Gmail, Outlook, and other sites
 
-Juvin works in Gmail out of the box. To rewrite in email editors on other sites, press **Allow Juvin on all sites** in the popup. Your browser asks you to confirm. Juvin still reads a page only when you press the shortcut there.
+Juvin works in Gmail and Outlook on the web (outlook.live.com, outlook.office.com, and the other Outlook addresses) out of the box. To rewrite in email editors on other sites, press **Allow Juvin on all sites** in the popup. Your browser asks you to confirm. Juvin still reads a page only when you press the shortcut there.
 
 ## The browser's own shortcut
 

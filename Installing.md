@@ -45,7 +45,7 @@ Juvin is then in the Start menu, and under **Settings, Apps, Installed apps**:
 
 **Updating:** quit Juvin from its menu bar icon, then drag the new version onto Applications and replace the old one.
 
-**Removing:** quit Juvin and move it from Applications to the Bin. Your settings are in `~/Library/Application Support/Juvin`.
+**Removing:** first use **Delete all data** in [Settings](Settings#privacy-and-data) to remove the launch-at-login entry, then quit Juvin and move it from Applications to the Bin. Your settings are in `~/Library/Application Support/Juvin`.
 
 ## Linux
 
@@ -78,7 +78,7 @@ Juvin shows an icon in the system tray where your desktop has one. On GNOME that
 
 **Updating:** install the newer deb or rpm the same way, or replace the AppImage with the new one.
 
-**Removing:** `sudo apt remove juvin` or `sudo dnf remove juvin`, or delete the AppImage. Your settings are in `~/.local/share/Juvin`.
+**Removing:** first use **Delete all data** in [Settings](Settings#privacy-and-data), which removes the shortcut Juvin registered with your desktop and the launch-at-login entry. Then `sudo apt remove juvin` or `sudo dnf remove juvin`, or delete the AppImage. Your settings are in `~/.local/share/Juvin`.
 
 ## Next
 
