@@ -74,7 +74,7 @@ chmod +x Juvin-<version>-x86_64.AppImage
 
 The first start adds Juvin to your application menu. If you move the AppImage later, run it once from its new place.
 
-Juvin shows an icon in the system tray where your desktop has one. On GNOME that needs the AppIndicator extension, which Ubuntu includes. Without a tray, closing the window quits Juvin.
+Juvin shows an icon in the system tray where your desktop has one. On GNOME that needs the AppIndicator extension, which Ubuntu includes. Without a tray, closing the window quits Juvin. Where the tray icon has no menu, such as Sway with swaybar, quit from **Settings, General, Quit Juvin**.
 
 **Updating:** install the newer deb or rpm the same way, or replace the AppImage with the new one.
 

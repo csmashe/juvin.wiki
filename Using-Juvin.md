@@ -22,7 +22,9 @@ When the rewrite is ready, it replaces your selection in place. A note says so, 
 
 Juvin reads the whole conversation, including messages Gmail has collapsed, so the rewrite keeps the deadlines, names, and promises already in the thread. It only ever changes your draft.
 
-In Outlook, Juvin reads the messages that are open on the page. When some are collapsed, the right-click list says **Loaded messages only** and how many it skipped; open them before you press the shortcut if they matter. A reply in its own tab or window carries the earlier message quoted below it, and Juvin reads that.
+In Outlook, Juvin reads the messages that are open on the page. When some are collapsed, the right-click list says **Loaded messages only** and how many it skipped; open them before you press the shortcut if they matter. A reply in its own tab or window carries the earlier message quoted below it, and Juvin reads that, also after Outlook moves it into the editor.
+
+If Gmail or Outlook changes its page so that Juvin no longer recognizes the draft editor, Juvin still rewrites the text you selected and uses the page's visible text as the conversation. The right-click list then says **Visible text only**.
 
 ## Ask for something else
 

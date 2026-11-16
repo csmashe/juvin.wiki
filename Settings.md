@@ -37,7 +37,7 @@ Which browsers Juvin is registered with, which extensions are connected now, and
 - **Rewrite history:** off by default. When on, each draft and its rewrite are kept on this computer for the time you choose under **Keep rewrites for**, then removed.
 - **Provenance capture:** off by default. Keeps the exact prompt sent for each rewrite in its history entry.
 - **Crash reports:** see [Privacy](Privacy#crash-reports).
-- **Data folder:** where Juvin keeps its settings and history. **Export history**, **Clear history**, and **Delete all data**, which removes history, settings, stored keys, the launch-at-login entry, and the shortcut registered with your desktop; setup runs again the next time Juvin starts.
+- **Data folder:** where Juvin keeps its settings and history. **Export history**, **Clear history**, and **Delete all data**, which removes history, settings, stored keys, the launch-at-login entry, the shortcut registered with your desktop, and Juvin's logs; setup runs again the next time Juvin starts.
 
 ![Privacy and data](images/settings-privacy-and-data.png)
 
@@ -46,6 +46,7 @@ Which browsers Juvin is registered with, which extensions are connected now, and
 - **Your name:** Juvin signs with it where your draft signs, and fills in placeholders such as [Your Name] the model leaves. Leave it empty to keep sign-offs as you wrote them.
 - **Launch at login:** start Juvin in the background when you sign in.
 - **Close to tray:** closing the window keeps Juvin running in the tray.
+- **Quit Juvin:** stops Juvin and its shortcut, the same as **Exit** in the tray menu. Use it where the tray has no menu, such as Sway with swaybar.
 
 ![General](images/settings-general.png)
 
